@@ -13,6 +13,7 @@ Version 2.2
 - Properly load and use currency format types
   (https://github.com/python-babel/babel/issues/201)
 - Add list formatting
+- Allow file locations without line numbers (https://github.com/python-babel/babel/pull/279)
 
 Version 2.1
 -----------
