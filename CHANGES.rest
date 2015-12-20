@@ -15,6 +15,7 @@ Version 2.2
 - Add list formatting
 - Allow file locations without line numbers (https://github.com/python-babel/babel/pull/279)
 - Allow passing a callable to `extract()` (https://github.com/python-babel/babel/pull/289)
+- Add an ordinal_form property to Locale (https://github.com/python-babel/babel/pull/270)
 
 Version 2.1
 -----------
