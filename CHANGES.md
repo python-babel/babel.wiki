@@ -1,10 +1,15 @@
 Babel Changelog
 ===============
 
+Version 2.3
+-----------
+
+(Feature release, release data to be decided)
+
 Version 2.2
 -----------
 
-(Feature release, release date to be decided)
+(Feature release, released on January 2nd 2016)
 
 ### Bugfixes
 
@@ -35,7 +40,6 @@ Version 2.2
 * Numbers: Use cdecimal by default when available (b6169be)
 * Numbers: Use the CLDR's suggested number of decimals for format_currency (#139) (201ed50)
 * Times: Add format_timedelta(format='narrow') support (edc5eb5)
-
 
 Version 2.1
 -----------
