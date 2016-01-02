@@ -7,7 +7,7 @@ Version 2.2
 (Feature release, release date to be decided)
 
 - Upgraded data to CLDR 28 (https://github.com/python-babel/babel/pull/292)
-- Add official support for Python 3.4
+- Add official support for Python 3.4 and 3.5
 - Use the CLDR recommended amount of decimal digits when formatting
   currencies (https://github.com/python-babel/babel/issues/139)
 - Properly load and use currency format types
