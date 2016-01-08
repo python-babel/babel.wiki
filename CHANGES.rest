@@ -6,6 +6,11 @@ Version 2.3
 
 (Feature release, release data to be decided)
 
+Internal improvements
+~~~~~~~~~~~~~~~~~~~~~
+
+* The CLI frontend and Distutils commands use a shared implementation (#311)
+  
 Version 2.2
 -----------
 
