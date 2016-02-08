@@ -6,6 +6,8 @@ Version 2.3
 
 (Feature release, release data to be decided)
 
+**Needs to be updated based on closed PRs!**
+
 Internal improvements
 ~~~~~~~~~~~~~~~~~~~~~
 
@@ -16,6 +18,8 @@ Features
 
 * Add an API for territory language data (https://github.com/python-babel/babel/pull/315)
 * The CLI learned to accept multiple domains (https://github.com/python-babel/babel/pull/335)
+* Timezone formatting has been improved (https://github.com/python-babel/babel/pull/338)
+
 
 Bugfixes
 ~~~~~~~~
