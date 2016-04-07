@@ -1,8 +1,13 @@
 Babel Changelog
 ===============
 
+Next
+----
+
 Version 2.3
 -----------
+
+(Feature release, released on April 8th)
 
 Internal improvements
 ~~~~~~~~~~~~~~~~~~~~~
@@ -36,8 +41,6 @@ Bugfixes
 * Messages: Gettext operands are now generated correctly (https://github.com/python-babel/babel/pull/295)
 * Messages: Message extraction has been taught to detect encodings better (https://github.com/python-babel/babel/pull/274)
 
-
-  
 Version 2.2
 -----------
 
