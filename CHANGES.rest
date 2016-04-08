@@ -4,6 +4,16 @@ Babel Changelog
 Next
 ----
 
+Version 2.3.2
+-------------
+
+(Bugfix release, released on April 8th)
+
+Bugfixes
+~~~~~~~~
+
+* Dates: Period (am/pm) formatting was broken in certain locales (namely zh_TW). Thanks to @jun66j5 for the bug report. (https://github.com/python-babel/babel/issues/378, https://github.com/python-babel/babel/issues/379) 
+
 Version 2.3
 -----------
 
