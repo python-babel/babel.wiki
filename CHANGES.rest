@@ -1,6 +1,11 @@
 Babel Changelog
 ===============
 
+Next
+----
+
+(Track changes here.)
+
 Version 2.3.2
 -------------
 
